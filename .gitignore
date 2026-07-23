@@ -1,0 +1,34 @@
+# Build output
+build/
+
+# Managed components (auto-downloaded by component manager)
+managed_components/
+
+# ESP-IDF build artifacts
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+.cproject
+.project
+.settings/
+
+# Docs / datasheets
+*.pdf
+max98357_full.txt
+
+# Unused wav files (replaced by TTS)
+voice/*.wav
+voice/convert_ogg_to_c.py
+
+# OS
+.DS_Store
+Thumbs.db
